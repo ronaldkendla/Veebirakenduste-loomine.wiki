@@ -7,4 +7,4 @@ http://ronaldreijoveebirakendused.azurewebsites.net/  Link meie azure lehele. (M
 
 Teiseks etapiks saime suhteliselt vähe tehtud.
 
-Kolmandaks etapiks saime tehtud juba jupp HTMLi, CSSi. Samuti saime tehtud andmete salvestamise andmebaasi, kasutades PHPd ja MySQLi. Ka login on olemas, Facebooki, aga sellega on hetkel veel probleem. Sign in saab vajutada ja töötab. 
+Kolmandaks etapiks saime tehtud juba jupp HTMLi, CSSi. Samuti saime tehtud andmete salvestamise andmebaasi, kasutades PHPd ja MySQLi. Ka login on olemas, Facebooki, aga sellega on hetkel veel probleem. Sign in saab vajutada ja töötab. Offline mode peaks ka teoreetiliselt töötama, aga midagi jääb veel vajakka. 
